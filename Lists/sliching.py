@@ -1,0 +1,15 @@
+listy=(1,2,3,4,5,6,7,8,9,0)
+l1=listy[:]
+l2=listy[2:8:2]
+l3=listy[8:2:-1]
+l4=listy[2:-1]
+l5=listy[:-3]
+l6=listy[2:8:-2]
+l7=listy[8:2:-1]
+print(l1)
+print(l2)
+print(l3)
+print(l4)
+print(l5)
+print(l6)
+print(l7)

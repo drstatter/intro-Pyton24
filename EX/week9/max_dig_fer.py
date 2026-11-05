@@ -8,7 +8,7 @@ def compare_num_by_max_fer(listy):
         if val>max_fer:
             max_fer=val
             max_val=num
-        return max_val
+    return max_val
 
 def find_max_fer(num):
     dig_count=[0]*10

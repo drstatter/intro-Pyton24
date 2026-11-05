@@ -33,7 +33,7 @@ def main():
         if choice == "2":
             delete_student(name_2_grade_dic)
         if choice == "3":
-            show_average_grade(name_2_grade_dic)
+            print(show_average_grade(name_2_grade_dic))
     print(name_2_grade_dic)
 if __name__ == '__main__':
     main()

@@ -10,8 +10,8 @@ while not is_correct and low <= high:
         is_correct=True
     else:
         if answer=="UP":
-            low = mid
+            low = mid+1
         else:
-            high=mid
+            high=mid-1
 
 

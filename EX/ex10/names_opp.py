@@ -9,6 +9,7 @@ def find_elements(list1,list2,par):
         for element in set1:
             if element in set2:
                 back.add(element)
+        return back
     if par==UNION:
         return set1 | set2
     if par==DEFSET:

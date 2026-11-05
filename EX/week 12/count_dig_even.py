@@ -96,12 +96,6 @@ def rec_ser_5pointers(num):
 for i in range(4,10):
     print(rec_ser_5pointers(i),end=" ")
 
-    #print(mod_adding(27,4))
-    # print(count_dig(2342))
-    # print(count_dig_even_rec(423))
-    # print(dig_in_number(2342,4))
-    # print(dig_in_number(2342, 5))
-    # print(dig_in_number(2342, 0))
 def climb_ladder(steps, path=[]):
         if steps == 0:
             print("->".join(path))

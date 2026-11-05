@@ -26,15 +26,20 @@ def find_common_dig_with_count(number):
         dig=number%10
         dig_list[dig]+=1
         number//=10
-    find_max_number_in_list(dig_list)
+    max_dig=0
+    for dig in range(10):
+        if dig_list[dig]>dig_list[max_dig]:
+            max_dig=dig
+    return max_dig
 
 
 
 def main():
     number=121311131131# int(input("Number "))
     result=find_common_dig(number)
-    result1=find_common_dig_with_count(result)
+    result1=find_common_dig_with_count(number)
     print(result)
+    print(result1)
 
 if __name__ == '__main__':
     main()

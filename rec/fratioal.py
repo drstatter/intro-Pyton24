@@ -1,4 +1,6 @@
-#work only for ints
+#work only for non-negative ints
 def factorial(n):
-             return n * factorial(n-1)
-print(factorial(-3))
+    if n <= 1:
+        return 1
+    return n * factorial(n-1)
+print(factorial(5))

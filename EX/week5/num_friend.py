@@ -1,4 +1,4 @@
-TOP=10  000
+TOP=10000
 for num in range(1,TOP):
     sum = 0
     for i in range(1,num):

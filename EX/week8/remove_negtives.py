@@ -1,5 +1,5 @@
 def remove_neg(listy):
-    for x in listy:
+    for x in listy[:]:
         if x < 0:
             listy.remove(x)
     # no need for returning
